@@ -1,10 +1,10 @@
 fx_version 'cerulean'
-description "Loadingscreen script by BebikDEV"
+description "Loadingscreen script by forza"
 games { 'gta5' }
 lua54 "yes"
 
-author 'Bebik(digitalranger)'
-description 'Discord : https://discord.gg/4VwXy4aDBd'
+author 'forza'
+description 'oombikko'
 version '1.1.0'
 
 loadscreen 'index.html'
